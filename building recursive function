@@ -1,0 +1,14 @@
+function reverseString(str) {
+    // Base case:
+    if (str.length <= 1) {
+        return str;
+    }
+    // Recursive case:
+    return str[str.length - 1] + reverseString(str.slice(0, -1));
+}
+
+// Testing the function
+console.log(reverseString("hello"));    
+console.log(reverseString("javascript")); 
+console.log(reverseString("blahblah"));         
+console.log(reverseString(""));
